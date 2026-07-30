@@ -1,0 +1,6 @@
+{
+  "name": "Gráfica Mainardi Premium",
+  "description": "Landing page exclusiva para embalagens de luxo, caixas rígidas, kits corporativos e datas comemorativas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
