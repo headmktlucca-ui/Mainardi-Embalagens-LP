@@ -61,7 +61,7 @@ const CASES_DATA: CaseStudy[] = [
     segment: 'Pizzaria & Restaurante',
     location: 'Fronteira - RS (55)',
     image: caseDomPapitoImg,
-    tagline: 'Comemoração de 10 Anos com Mascote e Autoridade no Kraft',
+    tagline: 'Impacte seu cliente e agrege valor na sua gastronomia.',
     badge: 'Selo Comemorativo 10 Anos',
     description:
       'Caixa personalizada em papel kraft nobre com ilustração do chef mascote e selo especial "10 Anos - A melhor pizza da fronteira", conectando tradição e carinho ao cliente.',
