@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { FINISHES } from '../data/content';
+import { FINISHES, COMPANY_INFO } from '../data/content';
 import { FinishItem } from '../types';
 import { Sparkles, Check, ArrowRight } from 'lucide-react';
 
@@ -67,13 +67,17 @@ export const FinishesSection: React.FC<FinishesSectionProps> = ({
                 </div>
 
                 <div className="pt-2 flex items-center justify-between">
-                  <button
-                    onClick={() => onRequestSample(finish.title)}
+                  <a
+                    href={`https://wa.me/${COMPANY_INFO.whatsappNumber}?text=${encodeURIComponent(
+                      `Olá! Gostaria de solicitar uma cotação para o produto/modelo: ${finish.title}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-xs text-[#E52E35] font-bold hover:underline flex items-center gap-1"
                   >
-                    <span>Solicitar amostra com este acabamento</span>
+                    <span>Solicitar Cotação</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>

@@ -40,17 +40,17 @@ const CASES_DATA: CaseStudy[] = [
   },
   {
     id: 'chale-pizzaria',
-    clientName: 'Chalé Pizzaria - Forno à Lenha',
+    clientName: 'Chalé Pizzaria',
     segment: 'Pizzaria Tradicional',
     location: 'Canela - RS (Serra Gaúcha)',
     image: caseChaleImg,
     tagline: 'Design Limpo & Identidade Acolhedora da Serra Gaúcha',
     badge: 'Tradição Desde 2014',
     description:
-      'Desenvolvimento de caixa oitavada branca com arte em verde e vermelho destacando o selo de Forno à Lenha e a tradição da pizzaria em Canela/RS.',
+      'Desenvolvimento de caixa oitavada branca com arte em verde e vermelho destacando a tradição da pizzaria em Canela/RS.',
     highlights: [
       'Papelão branco de alta gramatura e higiene',
-      'Impressão offset com cores vivas e traços nítidos',
+      'Impressão de alta definição com cores vivas e traços nítidos',
       'Design que reforça a experiência gastronômica premium',
     ],
     contactInfo: '(54) 3282-3344 • Canela - RS',
@@ -58,7 +58,7 @@ const CASES_DATA: CaseStudy[] = [
   {
     id: 'dom-papito',
     clientName: 'Dom Papito Delivery',
-    segment: 'Pizzaria & Restaurante',
+    segment: 'Pizzaria & Delivery',
     location: 'Fronteira - RS (55)',
     image: caseDomPapitoImg,
     tagline: 'Impacte seu cliente e agrege valor na sua gastronomia.',
@@ -172,21 +172,13 @@ export const CasesSection: React.FC<CasesSectionProps> = ({ onOpenConfigurator }
               </div>
 
               {/* Card Footer Actions */}
-              <div className="p-6 pt-0 sm:p-7 sm:pt-0 flex flex-col sm:flex-row items-center gap-3">
+              <div className="p-6 pt-0 sm:p-7 sm:pt-0">
                 <button
                   onClick={() => handleConsultantRequest(item.clientName)}
-                  className="w-full sm:flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-3 rounded-xl transition-all shadow-sm hover:shadow flex items-center justify-center gap-2"
+                  className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-3 rounded-xl transition-all shadow-sm hover:shadow flex items-center justify-center gap-2"
                 >
                   <MessageSquare className="w-4 h-4" />
                   <span>Projeto Igual no WhatsApp</span>
-                </button>
-
-                <button
-                  onClick={onOpenConfigurator}
-                  className="w-full sm:w-auto bg-white border border-gray-300 hover:border-[#E52E35] text-gray-800 hover:text-[#E52E35] font-semibold text-xs px-4 py-3 rounded-xl transition-colors flex items-center justify-center gap-1.5"
-                >
-                  <span>Simular Caixa</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
             </div>
@@ -203,7 +195,7 @@ export const CasesSection: React.FC<CasesSectionProps> = ({ onOpenConfigurator }
               <span>Sua Marca com Qualidade de Grande Franquia</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-              Pronto para transformar a embalagem do seu restaurante?
+              Pronto para transformar a embalagem do seu delivery?
             </h3>
             <p className="text-sm text-gray-300 leading-relaxed">
               Fale diretamente com nossa engenharia gráfica. Desenvolvemos o projeto gráfico, protótipo físico de encaixe e amostras para a sua aprovação.

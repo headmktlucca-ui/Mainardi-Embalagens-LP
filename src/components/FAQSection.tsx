@@ -46,8 +46,81 @@ export const FAQSection: React.FC = () => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-6 pb-6 pt-2 text-sm text-gray-600 leading-relaxed border-t border-gray-100 animate-in fade-in duration-200">
+                  <div className="px-6 pb-6 pt-3 text-sm text-gray-600 leading-relaxed border-t border-gray-100 animate-in fade-in duration-200 space-y-4">
                     <p>{faq.answer}</p>
+
+                    {faq.pizzaSizes && (
+                      <div className="bg-orange-50/70 border border-orange-100 rounded-xl p-4 space-y-2">
+                        <h4 className="font-bold text-gray-900 text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2">
+                          <span>🍕</span> Caixas de Pizza (Tamanhos Disponíveis):
+                        </h4>
+                        <div className="flex flex-wrap gap-2 pt-1">
+                          {faq.pizzaSizes.map((size) => (
+                            <span
+                              key={size}
+                              className="bg-white text-gray-800 text-xs font-bold px-3 py-1 rounded-lg border border-orange-200 shadow-2xs"
+                            >
+                              {size}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {faq.boxSizeCategories && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        {faq.boxSizeCategories.map((cat) => (
+                          <div
+                            key={cat.category}
+                            className="bg-amber-50/60 border border-amber-200/80 rounded-xl p-3.5 space-y-2"
+                          >
+                            <h4 className="font-bold text-gray-900 text-xs uppercase tracking-wider flex items-center gap-1.5">
+                              <span>📦</span> {cat.category}:
+                            </h4>
+                            <div className="flex flex-wrap gap-1.5">
+                              {cat.sizes.map((s) => (
+                                <span
+                                  key={s}
+                                  className="bg-white text-gray-800 text-[11px] font-semibold px-2.5 py-1 rounded-md border border-amber-200/90 shadow-2xs"
+                                >
+                                  {s}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    {faq.bagSizesTable && (
+                      <div className="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3">
+                        <h4 className="font-bold text-gray-900 text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2">
+                          <span>🛍️</span> Tabela de Tamanhos das Sacolas de Papel:
+                        </h4>
+                        <div className="overflow-x-auto rounded-lg border border-gray-200 shadow-2xs">
+                          <table className="w-full text-left text-xs border-collapse">
+                            <thead>
+                              <tr className="bg-red-600 text-white font-bold">
+                                <th className="py-2.5 px-3">REF.</th>
+                                <th className="py-2.5 px-3">LARGURA</th>
+                                <th className="py-2.5 px-3">ALTURA</th>
+                                <th className="py-2.5 px-3">SANFONA</th>
+                              </tr>
+                            </thead>
+                            <tbody className="divide-y divide-gray-200 bg-white text-gray-700 font-medium">
+                              {faq.bagSizesTable.map((row) => (
+                                <tr key={row.ref} className="hover:bg-orange-50/50 transition-colors">
+                                  <td className="py-2 px-3 font-bold text-red-600">Ref. {row.ref}</td>
+                                  <td className="py-2 px-3">{row.larg}</td>
+                                  <td className="py-2 px-3">{row.alt}</td>
+                                  <td className="py-2 px-3">{row.sanf}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )}
               </div>

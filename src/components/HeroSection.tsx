@@ -82,38 +82,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </div>
             </div>
 
-            {/* Quick Benefits Pills */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              <div className="p-3 rounded-xl bg-white border border-gray-200 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-2.5 text-center sm:text-left">
-                <div className="p-2 rounded-lg bg-[#E52E35]/10 text-[#E52E35]">
-                  <Layers className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-gray-900">Proteção Térmica</div>
-                  <div className="text-[11px] text-gray-500">Mantém crocante e aquecido</div>
-                </div>
-              </div>
 
-              <div className="p-3 rounded-xl bg-white border border-gray-200 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-2.5 text-center sm:text-left">
-                <div className="p-2 rounded-lg bg-amber-500/10 text-amber-600">
-                  <ShieldCheck className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-gray-900">Barreira Antigordura</div>
-                  <div className="text-[11px] text-gray-500">Zero vazamento no transporte</div>
-                </div>
-              </div>
-
-              <div className="p-3 rounded-xl bg-white border border-gray-200 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-2.5 text-center sm:text-left">
-                <div className="p-2 rounded-lg bg-emerald-600/10 text-emerald-600">
-                  <Award className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold text-gray-900">Impressão Food-Grade</div>
-                  <div className="text-[11px] text-gray-500">Tintas e cartões atóxicos</div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Right Column: High Conversion Capture Form */}
@@ -218,6 +187,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                       <option value="Embalagens para Restaurantes e Assados">
                         Restaurantes e Assados
                       </option>
+                      <option value="Sacolas em Papel Personalizadas (Lojas e Comércio)">
+                        Sacolas de Papel (Lojas e Comércio)
+                      </option>
                     </select>
                   </div>
 
@@ -260,15 +232,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                   <span>🔒 Atendimento rápido via WhatsApp e E-mail.</span>
                 </div>
               </form>
-
-              <div className="mt-4 pt-4 border-t border-gray-200 text-center">
-                <button
-                  onClick={onOpenConfigurator}
-                  className="text-xs text-[#E52E35] hover:underline font-bold flex items-center justify-center gap-1 mx-auto"
-                >
-                  Deseja personalizar tamanhos e acabamentos? Abrir Simulador
-                </button>
-              </div>
             </div>
           </div>
         </div>

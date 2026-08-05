@@ -12,6 +12,7 @@ import {
   Linkedin,
 } from 'lucide-react';
 import { MainardiLogo } from './MainardiLogo';
+import iconInstImg from '../assets/images/icon_inst.png';
 
 interface FooterProps {
   onOpenLeadForm: () => void;
@@ -64,23 +65,24 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLeadForm }) => {
       {/* Main Footer Links & Company Details */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-gray-200">
-          {/* Col 1: Brand */}
+          {/* Col 1: Brand & Instagram Card */}
           <div className="space-y-4">
             <MainardiLogo size="md" variant="light" />
             <p className="text-xs text-gray-600 leading-relaxed pt-1">
               Mainardi Embalagens - Especialista em embalagens personalizadas de alta qualidade para pizzarias, lancherias, salgaderias e restaurantes.
             </p>
-            <div className="flex items-center gap-3 text-gray-600 pt-1">
-              <a
-                href="https://www.instagram.com/mainardiembalagens/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-gray-100 hover:text-[#E52E35] hover:bg-gray-200 transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram className="w-4 h-4" />
-              </a>
-            </div>
+            <a
+              href="https://www.instagram.com/mainardiembalagens/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-2 w-[60%] rounded-xl overflow-hidden transition-all duration-200 group"
+            >
+              <img
+                src={iconInstImg}
+                alt="Instagram Mainardi Embalagens"
+                className="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+            </a>
           </div>
 
           {/* Col 2: Endereço & Contato */}
@@ -127,7 +129,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLeadForm }) => {
               </li>
               <li>
                 <a href="#solucoes" className="hover:text-[#E52E35] transition-colors">
-                  Embalagens para Assados & Restaurantes
+                  Sacolas em Papel (Lojas e Comércio)
                 </a>
               </li>
             </ul>
@@ -154,9 +156,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLeadForm }) => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pt-8 text-center text-xs text-gray-500 flex flex-col items-center justify-center gap-2">
           <p>
             Mainardi Embalagens - Soluções Gráficas e Embalagens de Alta Performance.
+          </p>
+          <p className="text-[11px] text-gray-400">
+            Todas as imagens são ilustrativas. Consulte a disponibilidade.
           </p>
         </div>
       </div>

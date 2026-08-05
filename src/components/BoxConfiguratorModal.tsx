@@ -42,12 +42,13 @@ export const BoxConfiguratorModal: React.FC<BoxConfiguratorModalProps> = ({
     'Embalagens para Lancherias e Hamburguerias',
     'Caixas para Salgaderias e Confeitaria',
     'Embalagens para Restaurantes e Assados',
+    'Sacolas em Papel Personalizadas (Lojas e Comércio)',
   ];
 
   const finishOptions = [
     'Furos de Respiro de Vapor',
     'Barreira Antigordura Food-Grade',
-    'Impressão Offset Colorida High-Res',
+    'Impressão Colorida High-Res',
     'Personalização com WhatsApp e Redes',
     'Resistência ao Empilhamento no Delivery',
     'Travas de Segurança Antivazamento',

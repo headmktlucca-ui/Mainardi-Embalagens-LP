@@ -2,7 +2,8 @@ export type ProjectTypeOption =
   | 'Caixas para Pizzarias'
   | 'Embalagens para Lancherias e Hamburguerias'
   | 'Caixas para Salgaderias e Confeitaria'
-  | 'Embalagens para Restaurantes e Assados';
+  | 'Embalagens para Restaurantes e Assados'
+  | 'Sacolas em Papel Personalizadas (Lojas e Comércio)';
 
 export interface LeadFormData {
   nome: string;
@@ -48,10 +49,37 @@ export interface Testimonial {
   tags: string[];
 }
 
+export interface BagSizeRow {
+  ref: string;
+  larg: string;
+  alt: string;
+  sanf: string;
+}
+
+export interface BoxSizeCategory {
+  category: string;
+  sizes: string[];
+}
+
+export interface InstagramProfile {
+  username: string;
+  name: string;
+  url: string;
+  avatar: string;
+  postsCount: string;
+  followersCount: string;
+  followingCount: string;
+  bio: string;
+  category?: string;
+}
+
 export interface FAQItem {
   id: string;
   question: string;
   answer: string;
+  pizzaSizes?: string[];
+  boxSizeCategories?: BoxSizeCategory[];
+  bagSizesTable?: BagSizeRow[];
 }
 
 export interface ProcessStep {

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { SEGMENT_SOLUTIONS } from '../data/content';
-import { CheckCircle2, ArrowRight, Building2, ShoppingBag, Gift, Sparkles } from 'lucide-react';
+import { SEGMENT_SOLUTIONS, SACOLAS_TAMANHOS } from '../data/content';
+import { CheckCircle2, Building2, ShoppingBag, Gift, Sparkles, Store, Ruler } from 'lucide-react';
 
 interface SegmentSolutionsSectionProps {
   onSelectSegmentQuote: (segmentTitle: string) => void;
@@ -22,6 +22,8 @@ export const SegmentSolutionsSection: React.FC<SegmentSolutionsSectionProps> = (
         return <ShoppingBag className="w-4 h-4" />;
       case 'salgaderias':
         return <Gift className="w-4 h-4" />;
+      case 'lojas-comercio':
+        return <Store className="w-4 h-4" />;
       default:
         return <Sparkles className="w-4 h-4" />;
     }
@@ -36,7 +38,7 @@ export const SegmentSolutionsSection: React.FC<SegmentSolutionsSectionProps> = (
             <span className="text-mainardi-gradient">Negócio Gastronômico</span>.
           </h2>
           <p className="text-base text-gray-600">
-            Desenvolvemos a embalagem perfeita respeitando as características térmicas, o volume e a logística de entrega do seu produto.
+            Desenvolvemos a embalagem perfeita respeitando as características, o volume e a logística de entrega do seu produto.
           </p>
         </div>
 
@@ -123,39 +125,63 @@ export const SegmentSolutionsSection: React.FC<SegmentSolutionsSectionProps> = (
                   </span>
                 ))}
               </div>
-
-              <div className="pt-4">
-                <button
-                  onClick={() => onSelectSegmentQuote(activeSegment.title)}
-                  className="bg-[#E52E35] hover:bg-[#c01b22] text-white font-bold text-xs px-6 py-3.5 rounded-lg transition-all shadow-md flex items-center gap-2"
-                >
-                  <span>Solicitar Orçamento para {activeSegment.title}</span>
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              </div>
             </div>
 
             {/* Right Image Display */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-2xl overflow-hidden border border-gray-200 shadow-xl h-80 sm:h-96">
+            <div className="lg:col-span-5 flex flex-col justify-between">
+              <div className="relative rounded-2xl overflow-hidden border border-gray-200 shadow-xl h-72 sm:h-80">
                 <img
                   src={activeSegment.image}
                   alt={activeSegment.title}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-90" />
-                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-white/90 backdrop-blur-md border border-gray-200 shadow-sm">
-                  <p className="text-xs font-bold text-gray-900 mb-1">
-                    Atendimento Consultivo Mainardi Embalagens
-                  </p>
-                  <p className="text-[11px] text-gray-600">
-                    Prototipagem em tempo recorde com engenharia de embalagem focada no seu produto.
-                  </p>
-                </div>
               </div>
             </div>
           </div>
+
+          {/* Table of Bag Sizes if Lojas e Comércio */}
+          {activeSegment.id === 'lojas-comercio' && (
+            <div className="mt-10 pt-8 border-t border-gray-200">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <h4 className="text-base font-serif font-bold text-gray-900 flex items-center gap-2">
+                    <Ruler className="w-5 h-5 text-[#E52E35]" />
+                    <span>Tabela de Tamanhos Disponíveis para Sacolas de Papel</span>
+                  </h4>
+                  <p className="text-xs text-gray-600">
+                    Explore nossas opções e descubra qual tamanho se adapta perfeitamente à sua necessidade.
+                  </p>
+                </div>
+                <span className="text-xs font-semibold px-3 py-1 bg-amber-50 text-amber-800 border border-amber-200 rounded-full shrink-0 w-fit">
+                  Dimensões em centímetros (cm)
+                </span>
+              </div>
+
+              <div className="overflow-x-auto bg-gray-50 border border-gray-200 rounded-2xl p-2 sm:p-4 shadow-inner">
+                <table className="w-full text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-gray-200 text-gray-800 font-extrabold bg-gray-200/70 rounded-lg">
+                      <th className="py-2.5 px-3 rounded-l-lg">REF.</th>
+                      <th className="py-2.5 px-3">LARGURA (cm)</th>
+                      <th className="py-2.5 px-3">ALTURA (cm)</th>
+                      <th className="py-2.5 px-3 rounded-r-lg">SANFONA (cm)</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-200">
+                    {SACOLAS_TAMANHOS.map((size) => (
+                      <tr key={size.ref} className="hover:bg-white transition-colors">
+                        <td className="py-2 px-3 font-bold text-[#E52E35]">Ref. {size.ref}</td>
+                        <td className="py-2 px-3 text-gray-800 font-medium">{size.largura}</td>
+                        <td className="py-2 px-3 text-gray-800 font-medium">{size.altura}</td>
+                        <td className="py-2 px-3 text-gray-800 font-medium">{size.sanfona}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </section>

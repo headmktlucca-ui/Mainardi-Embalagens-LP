@@ -25,7 +25,7 @@ export const PrototypeRequestModal: React.FC<PrototypeRequestModalProps> = ({
     whatsapp: '',
     empresa: '',
     tipoProjeto: 'Caixas de Pizza Octogonais',
-    finishInterests: 'Impressão Offset + Respiros + Barreira Antigordura',
+    finishInterests: 'Impressão de Alta Definição + Respiros + Barreira Antigordura',
   });
 
   if (!isOpen) return null;

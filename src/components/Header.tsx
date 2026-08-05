@@ -74,14 +74,6 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConfigurator }) => {
 
           {/* Header Action Buttons */}
           <div className="hidden lg:flex items-center gap-3">
-            <button
-              onClick={onOpenConfigurator}
-              className="text-xs font-semibold px-4 py-2.5 rounded-lg border border-[#E52E35]/30 text-[#E52E35] bg-[#E52E35]/5 hover:bg-[#E52E35]/10 transition-colors flex items-center gap-1.5"
-            >
-              Simular Projeto
-              <ChevronRight className="w-3.5 h-3.5" />
-            </button>
-
             <a
               href={whatsappUrl}
               target="_blank"
