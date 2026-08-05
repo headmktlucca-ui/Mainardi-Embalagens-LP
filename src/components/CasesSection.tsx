@@ -131,11 +131,11 @@ export const CasesSection: React.FC<CasesSectionProps> = ({ onOpenConfigurator }
             >
               <div>
                 {/* Image Showcase Container */}
-                <div className="relative aspect-square sm:aspect-[4/3] overflow-hidden bg-gray-900">
+                <div className="relative aspect-square sm:aspect-[4/3] overflow-hidden bg-gray-900 flex items-center justify-center">
                   <img
                     src={item.image}
                     alt={`Embalagem personalizada ${item.clientName}`}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity" />

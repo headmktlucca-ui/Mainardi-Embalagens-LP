@@ -50,6 +50,15 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLeadForm }) => {
               <MessageSquare className="w-5 h-5" />
               <span>Fale Conosco</span>
             </a>
+            <a
+              href="https://www.instagram.com/mainardiembalagens/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white font-extrabold text-sm px-8 py-4 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2.5 hover:scale-105 active:scale-95"
+            >
+              <Instagram className="w-5 h-5" />
+              <span>Siga no Instagram</span>
+            </a>
           </div>
         </div>
       </div>

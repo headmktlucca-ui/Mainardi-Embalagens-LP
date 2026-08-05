@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { MessageSquare, Menu, X, Sparkles, ChevronRight } from 'lucide-react';
+import { MessageSquare, Menu, X, Sparkles, ChevronRight, Instagram } from 'lucide-react';
 import { COMPANY_INFO } from '../data/content';
 import { MainardiLogo } from './MainardiLogo';
 
@@ -32,53 +32,64 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConfigurator }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-4 sm:gap-6">
           {/* Logo Mainardi */}
-          <a href="#" className="flex items-center gap-3 group">
+          <a href="#" className="flex items-center gap-3 shrink-0 group">
             <MainardiLogo size="md" variant="light" />
           </a>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-700">
+          {/* Centered Navigation Links */}
+          <nav className="hidden md:flex items-center justify-center gap-5 lg:gap-6 xl:gap-8 text-sm font-semibold text-gray-700 flex-1 px-4">
             <a
               href="#acabamentos"
-              className="hover:text-[#E52E35] transition-colors"
+              className="hover:text-[#E52E35] transition-colors whitespace-nowrap"
             >
               Modelos de Embalagens
             </a>
             <a
               href="#solucoes"
-              className="hover:text-[#E52E35] transition-colors"
+              className="hover:text-[#E52E35] transition-colors whitespace-nowrap"
             >
               Soluções Especiais
             </a>
             <a
               href="#cases"
-              className="hover:text-[#E52E35] transition-colors text-[#E52E35] font-bold"
+              className="hover:text-[#E52E35] transition-colors text-[#E52E35] font-bold whitespace-nowrap"
             >
               Cases de Sucesso
             </a>
             <a
               href="#processo"
-              className="hover:text-[#E52E35] transition-colors"
+              className="hover:text-[#E52E35] transition-colors whitespace-nowrap"
             >
               Produção
             </a>
             <a
               href="#faq"
-              className="hover:text-[#E52E35] transition-colors"
+              className="hover:text-[#E52E35] transition-colors whitespace-nowrap"
             >
               FAQ
             </a>
           </nav>
 
-          {/* Header Action Buttons */}
-          <div className="hidden lg:flex items-center gap-3">
+          {/* Right Action Group: Instagram + Fale Conosco */}
+          <div className="hidden lg:flex items-center gap-3 shrink-0">
+            <a
+              href="https://www.instagram.com/mainardiembalagens/"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Siga a Mainardi no Instagram"
+              aria-label="Instagram @mainardiembalagens"
+              className="p-2.5 rounded-lg border border-gray-200 text-pink-600 bg-pink-50/50 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 hover:text-white hover:border-transparent transition-all shadow-2xs flex items-center justify-center hover:scale-105 active:scale-95"
+            >
+              <Instagram className="w-4.5 h-4.5" />
+            </a>
+
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs px-4 py-2.5 rounded-lg transition-all shadow-sm hover:shadow-md flex items-center gap-2 hover:scale-105 active:scale-95"
+              className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs px-4 py-2.5 rounded-lg transition-all shadow-xs hover:shadow-md flex items-center gap-2 hover:scale-105 active:scale-95 whitespace-nowrap"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Fale Conosco</span>
