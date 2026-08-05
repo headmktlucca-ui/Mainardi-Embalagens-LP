@@ -50,14 +50,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLeadForm }) => {
               <MessageSquare className="w-5 h-5" />
               <span>Fale Conosco</span>
             </a>
-
-            <button
-              onClick={onOpenLeadForm}
-              className="w-full sm:w-auto bg-white hover:bg-gray-50 border border-[#E52E35]/40 text-[#E52E35] font-extrabold text-sm px-8 py-4 rounded-xl transition-all shadow-sm flex items-center justify-center gap-2"
-            >
-              <FileText className="w-5 h-5" />
-              <span>Preencher Formulário de Orçamento</span>
-            </button>
           </div>
         </div>
       </div>
